@@ -43,6 +43,7 @@ February 23 Resilient Cyber LLM/AI Security & OWASP [YouTube](https://www.youtub
 ### July 2023
 ### June 2023
 ### May 2023
+🤖May 18 ISACA: The Art of Deception and the New Trust Model
 ### April 2023
 ### March 2023
 ### February 2023
