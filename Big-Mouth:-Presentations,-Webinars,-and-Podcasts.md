@@ -39,3 +39,10 @@ February 23 Resilient Cyber LLM/AI Security & OWASP [YouTube](https://www.youtub
 ### October 2023
 ### September2023
 🤖September 6 Blackmere Live: the Risks and Benefits of Using AI in Cybersecurity [Youtube](https://www.youtube.com/watch?v=oChyriiO4zU)
+### August 2023
+### July 2023
+### June 2023
+### April 2023
+### March 2023
+### February 2023
+### January 2023
