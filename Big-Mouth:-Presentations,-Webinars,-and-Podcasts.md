@@ -18,7 +18,7 @@
 ### June 2024
 🤖June 17 CSA AI Organizational Responsibilities Working Group
 ### May 2024
-🤖 May 14 Security Weekly: ASW#285Inside the OWASP Top 10 for LLM Applications[YouTube](https://www.youtube.com/watch?v=34gb3eeeJ3k)
+🤖 May 14 Security Weekly: ASW#285Inside the OWASP Top 10 for LLM Applications [YouTube](https://www.youtube.com/watch?v=34gb3eeeJ3k)
 
 🤖May 21 Discovering Frontier Gold
 ### April 2024
@@ -46,6 +46,6 @@
 🤖May 18 ISACA: The Art of Deception and the New Trust Model
 ### April 2023
 ### March 2023
-🤖March 10 ISSA: How to CISO: Communicating in Executive Before the Breach [Download pdf of slides] (https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/How-to-CISO-sandy-dunn-31023.pdf)
+🤖March 10 ISSA: How to CISO: Communicating in Executive Before the Breach [Download pdf of slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/How-to-CISO-sandy-dunn-31023.pdf)
 ### February 2023
 ### January 2023
