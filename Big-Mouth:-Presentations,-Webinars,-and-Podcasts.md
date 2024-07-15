@@ -21,6 +21,7 @@
 🤖May 21 Discovering Frontier Gold
 ### April 2024
 ### March 2024
+🤖 CSA Panel Perspectives
 ### February 2024
 🤖 February 10, HackFort AI Hacking Lab
 
