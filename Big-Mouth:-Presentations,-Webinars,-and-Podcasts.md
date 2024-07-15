@@ -29,6 +29,8 @@
 
 ### January 2024
 ### December 2023
+🤖Security Maturity: From Hostage Negotiator to Business Leader [YouTube](https://www.youtube.com/watch?v=gOfTdPMnCgE) 
 ### November 2023
 ### October 2023
 ### September2023
+🤖September 6 Blackmere Live: the Risks and Benefits of Using AI in Cybersecurity [Youtube](https://www.youtube.com/watch?v=oChyriiO4zU)
