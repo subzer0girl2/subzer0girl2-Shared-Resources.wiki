@@ -42,6 +42,7 @@ February 23 Resilient Cyber LLM/AI Security & OWASP [YouTube](https://www.youtub
 ### August 2023
 ### July 2023
 ### June 2023
+### May 2023
 ### April 2023
 ### March 2023
 ### February 2023
