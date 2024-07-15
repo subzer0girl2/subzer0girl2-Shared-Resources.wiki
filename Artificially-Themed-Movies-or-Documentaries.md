@@ -1,0 +1,7 @@
+###Black Mirror episodes about Artificial Intelligence
+
+* Black Mirror Season 2 Episode 1 Be Right Back Predicted Communication With the Deceased
+* Black Mirror Season 5 Episode 3 Rachel, Jack and Ashley Predicted Loss of Human Connection
+* Black Mirror Season 4 Episode 2 Arkangel Predicted Excessive AI Surveillance
+* Black Mirror Season 4 Episode 4 Hang the DJ Predicted Over-reliance on AI on Decision Making
+* Black Mirror Season 3 Episode 6 Hated in the Nation Predicted AI Bias and Discrimination
