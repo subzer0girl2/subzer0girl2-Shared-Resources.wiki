@@ -30,6 +30,7 @@
 
 
 ### January 2024
+🤖 January 15 ITSP Magazine Sean MartinOWASP LLM AI Security & Governance Checklist: Practical Steps To Harness the Benefits of Large Language Models While Minimizing Potential Security [YouTube](https://www.youtube.com/watch?v=1YLnuyrOBy8&list=PLnYu0psdcllS9aVGdiakVss9u7xgYDKYq&index=152)
 ### December 2023
 🤖Security Maturity: From Hostage Negotiator to Business Leader [YouTube](https://www.youtube.com/watch?v=gOfTdPMnCgE) 
 ### November 2023
