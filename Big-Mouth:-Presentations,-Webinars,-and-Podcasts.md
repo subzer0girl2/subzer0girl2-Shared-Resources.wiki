@@ -16,6 +16,7 @@
 🤖Risk Never Sleeps Podcast - Ed Gaudet
   
 ### June 2024
+🤖June 17 CSA AI Organizational Responsibilities Working Group
 ### May 2024
 ### April 2024
 ### March 2024
