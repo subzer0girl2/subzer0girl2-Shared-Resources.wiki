@@ -27,8 +27,7 @@
 🤖 March 23 HackFort AI Hacking Lab
 ### February 2024
 🤖February 22 MLSecOps Podcast: Finding a Balance: LLMs, Innovation, and Security [Link](https://mlsecops.com/podcast/finding-a-balance-llms-innovation-and-security)
-February 23 Resilient Cyber LLM/AI Security & OWASP [YouTube](https://www.youtube.com/watch?v=lA5Qje5BM8A)
-🤖
+🤖 February 23 Resilient Cyber LLM/AI Security & OWASP [YouTube](https://www.youtube.com/watch?v=lA5Qje5BM8A)
 
 ### January 2024
 🤖 January 15 ITSP Magazine Sean MartinOWASP LLM AI Security & Governance Checklist: Practical Steps To Harness the Benefits of Large Language Models While Minimizing Potential Security [YouTube](https://www.youtube.com/watch?v=1YLnuyrOBy8&list=PLnYu0psdcllS9aVGdiakVss9u7xgYDKYq&index=152)
