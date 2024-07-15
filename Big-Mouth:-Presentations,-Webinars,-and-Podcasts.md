@@ -8,10 +8,8 @@
 
 
 ### July 2024
-* [July 12 Ai Hackerspace, lightening talk AI Security, Gotchas, Devils, & Trolls](https://agentics.ruv.io/blog/ai-hackerspace-july-12)  
-
-[pdf version of slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/AISecurity-Gotchas-Devils-Trolls-SandyDunn71224.pdf)
-* [Promptcast July 14 Episode 3](https://open.spotify.com/episode/62zvV8hyccXxk24LgMcXa4?si=8DjpsSseSECsgpnQ4eXvKw&nd=1&dlsi=0371bc08e46547ad)
+🤖[July 12 Ai Hackerspace, lightening talk AI Security, Gotchas, Devils, & Trolls](https://agentics.ruv.io/blog/ai-hackerspace-july-12)
+ ➡️[pdf version of slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/AISecurity-Gotchas-Devils-Trolls-SandyDunn71224.pdf   🤖[Promptcast July 14 Episode 3](https://open.spotify.com/episode/62zvV8hyccXxk24LgMcXa4?si=8DjpsSseSECsgpnQ4eXvKw&nd=1&dlsi=0371bc08e46547ad)
   
 ### June 2024
 ### May 2024
