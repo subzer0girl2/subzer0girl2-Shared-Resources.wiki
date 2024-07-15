@@ -1,5 +1,5 @@
 ### October 2024
-
+🤖  October 3 ITC Cyber Summit at Boise Entrepreneur Week  Strategically Navigating Generative AI: Finding Treasure & Avoiding Sharks
 
 ### September 2024
 
