@@ -1,5 +1,6 @@
 ### October 2024
-🤖  October 3 ITC Cyber Summit at Boise Entrepreneur Week  Strategically Navigating Generative AI: Finding Treasure & Avoiding Sharks
+
+
 
 ### September 2024
 
@@ -38,6 +39,8 @@
 ### November 2023
 🤖November 8 The Montana High Tech Business Alliance Panel: The Security Implications of Generative AI [Link](https://www.mthightech.org/the-security-implications-of-generative-ai)
 ### October 2023
+🤖 October 3 ITC Cyber Summit at Boise Entrepreneur Week Strategically Navigating Generative AI: Finding Treasure & Avoiding Sharks
+🤖 October 19 Boise Cascade Cybersecurity Awareness Guest Speaker
 ### September2023
 🤖September 6 Blackmere Live: the Risks and Benefits of Using AI in Cybersecurity [Youtube](https://www.youtube.com/watch?v=oChyriiO4zU)
 ### August 2023
