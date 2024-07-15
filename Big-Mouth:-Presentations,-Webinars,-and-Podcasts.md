@@ -24,6 +24,7 @@
 🤖 CSA Panel Perspectives
 🤖 March 23 HackFort AI Hacking Lab
 ### February 2024
+🤖February 23 Resilient Cyber LLM/AI Security & OWASP [YouTube](https://www.youtube.com/watch?v=lA5Qje5BM8A)
 
 
 ### January 2024
