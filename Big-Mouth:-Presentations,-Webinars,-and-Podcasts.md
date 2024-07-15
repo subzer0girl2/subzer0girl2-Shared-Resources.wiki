@@ -18,6 +18,7 @@
 ### June 2024
 🤖June 17 CSA AI Organizational Responsibilities Working Group
 ### May 2024
+🤖May 21 Discovering Frontier Gold
 ### April 2024
 ### March 2024
 ### February 2024
