@@ -22,6 +22,7 @@
 
 🤖May 21 Discovering Frontier Gold
 ### April 2024
+🤖
 ### March 2024
 🤖 CSA Panel Perspectives
 🤖 March 23 HackFort AI Hacking Lab
@@ -42,9 +43,11 @@
 ### August 2023
 ### July 2023
 ### June 2023
+🤖 June 29 Vincent Serpico Founders Workshop Generative Ai Threats: Safely Using AI & Defending against AI Threats
 ### May 2023
 🤖May 18 ISACA: The Art of Deception and the New Trust Model
 ### April 2023
+🤖 April 7 Quartz Network: the Benefits of Good Culture (Happy Employees)
 ### March 2023
 🤖March 10 ISSA: How to CISO: Communicating in Executive Before the Breach [Download pdf of slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/How-to-CISO-sandy-dunn-31023.pdf)
 ### February 2023
