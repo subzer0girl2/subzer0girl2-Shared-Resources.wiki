@@ -18,7 +18,8 @@
 ### June 2024
 🤖June 17 CSA AI Organizational Responsibilities Working Group
 ### May 2024
-🤖 May 14 Security Weekly: ASW#285Inside the OWASP Top 10 for LLM Applications[YouTube](https://www.youtube.com/watch?v=34gb3eeeJ3k) 
+🤖 May 14 Security Weekly: ASW#285Inside the OWASP Top 10 for LLM Applications[YouTube](https://www.youtube.com/watch?v=34gb3eeeJ3k)
+
 🤖May 21 Discovering Frontier Gold
 ### April 2024
 ### March 2024
