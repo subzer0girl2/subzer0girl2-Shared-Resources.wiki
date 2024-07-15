@@ -19,7 +19,6 @@
 🤖June 17 CSA AI Organizational Responsibilities Working Group
 ### May 2024
 🤖 May 14 Security Weekly: ASW#285Inside the OWASP Top 10 for LLM Applications[YouTube](https://www.youtube.com/watch?v=34gb3eeeJ3k) 
-### November 2023
 🤖May 21 Discovering Frontier Gold
 ### April 2024
 ### March 2024
@@ -27,7 +26,6 @@
 🤖 March 23 HackFort AI Hacking Lab
 ### February 2024
 🤖February 23 Resilient Cyber LLM/AI Security & OWASP [YouTube](https://www.youtube.com/watch?v=lA5Qje5BM8A)
-
 
 ### January 2024
 🤖 January 15 ITSP Magazine Sean MartinOWASP LLM AI Security & Governance Checklist: Practical Steps To Harness the Benefits of Large Language Models While Minimizing Potential Security [YouTube](https://www.youtube.com/watch?v=1YLnuyrOBy8&list=PLnYu0psdcllS9aVGdiakVss9u7xgYDKYq&index=152)
