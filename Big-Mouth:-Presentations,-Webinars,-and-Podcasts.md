@@ -3,9 +3,12 @@
 
 
 ### September 2024
+🤖 September 5, RSA virtual conference. AI Threat Security Checklist
 
+🤖 September 24, Sept. 24. The meeting time is 10:00 – 11:30 Pacific Time
 
 ### August 2024
+🤖 [August 13, 2024, Canadian Cybersecurity Podcast, hosted by Daemon Behr](https://designingrisk.com/2024/08/13/episode-10-the-owasp-top-10-for-llms-apps-cybersecurity-and-governance-checklist-with-sandy-dunn/)
 
 
 ### July 2024
