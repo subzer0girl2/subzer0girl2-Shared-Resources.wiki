@@ -7,6 +7,7 @@
 ### April 2025
 🤖 RSA CISO Panel Tuesday April 29 
 ### March 2025
+🤖 March 12 BSU Students
 
 ### February 2025
 🤖 February 6th, CISO Stories, AI Governance with Rock Lambros, Dustin Sachs
