@@ -20,10 +20,8 @@
 
 ### November 2024
 🤖 November 7 Splx.ai office grand opening
+🤖 November 27 OWASP Top Ten for LLM Podcast with Scott Clinton & Aubrey King
 ### October 2024
-
-
-
 ### September 2024
 🤖 September 5, RSA virtual conference. AI Threat Security Checklist
 
