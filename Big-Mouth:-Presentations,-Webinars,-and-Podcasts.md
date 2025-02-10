@@ -1,3 +1,25 @@
+
+
+### June 2025
+
+### May 2025
+
+### April 2025
+🤖 RSA CISO Panel Tuesday April 29 
+### March 2025
+
+### February 2025
+🤖 February 6th, CISO Stories, AI Governance with Rock Lambros, Dustin Sachs
+
+### January 2025
+🤖 January 22, ITSP Magazine Podcast : Redefining Cybersecurity : Sean Martin & Rock Lambros
+🤖 January 30, The Beckage Firm : Level One Prompting 
+
+### December 2024
+🤖 December 10, guest speaker LearnPrompting AI Red Teaming Master Class: Lessons from a CISO & OWASP Top 10 LLM Risks
+
+### November 2024
+🤖 November 7 Splx.ai office grand opening
 ### October 2024
 
 
