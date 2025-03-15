@@ -13,7 +13,8 @@
 🤖 February 6th, CISO Stories, AI Governance with Rock Lambros, Dustin Sachs
 
 ### January 2025
-🤖 January 22, ITSP Magazine Podcast : Redefining Cybersecurity : Sean Martin & Rock Lambros
+🤖 January 22, [ITSP Magazine Podcast : Redefining Cybersecurity : Sean Martin & Rock Lambros](https://www.youtube.com/watch?v=hKGoK8o9jEc)
+
 🤖 January 30, The Beckage Firm : Level One Prompting 
 
 ### December 2024
