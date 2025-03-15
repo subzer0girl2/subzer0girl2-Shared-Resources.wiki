@@ -10,7 +10,7 @@
 🤖 March 12 BSU Students
 
 ### February 2025
-🤖 February 6th, CISO Stories, AI Governance with Rock Lambros, Dustin Sachs
+🤖 February 6th, [CISO Stories, AI Governance with Rock Lambros, Dustin Sachs](https://www.scworld.com/cybercast/ai-and-cybersecurity-balancing-innovation-ethics-and-risk)
 
 ### January 2025
 🤖 January 22, [ITSP Magazine Podcast : Redefining Cybersecurity : Sean Martin & Rock Lambros](https://www.youtube.com/watch?v=hKGoK8o9jEc)
