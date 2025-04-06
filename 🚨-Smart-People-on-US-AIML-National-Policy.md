@@ -1,0 +1,5 @@
+| [Ben Buchanan](https://www.linkedin.com/in/buchananbenjamin/) | Very smart :) wrote a lot of the current US AI Policy strategy documents and points out there is a Nation State / Arms angle to AI. <br>📗 Book: [The New Fire: War Peace and Democracy in the Age of AI](https://www.amazon.com/New-Fire-War-Peace-Democracy/dp/0262046547) |
+| :---- | :---- |
+| [Bruce Schneier](https://www.schneier.com/) | Cryptographer, computer security professional, privacy specialist. <br> Articles: <br> 📄[The Coming of AI Hackers](https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html)<br> 📄[Hacking back the AI Hacker](https://www.schneier.com/blog/archives/2024/11/prompt-injection-defenses-against-llm-cyberattacks.htm)   |
+| [Alex Stamos](https://cyber.fsi.stanford.edu/io/people/alex-stamos) | Cybersecurity expert, The CISO’s CISO, Currently CISO at SentinelOne. |
+| [Brian Christian](https://brianchristian.org/) | Writes on the complexity of humans & computer <br> 📗Books The Alignment Problem Algorithms to Live By The Most Human Human |
