@@ -3,3 +3,4 @@
 | [Bruce Schneier](https://www.schneier.com/) | Cryptographer, computer security professional, privacy specialist. <br> Articles: <br> 📄[The Coming of AI Hackers](https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html)<br> 📄[Hacking back the AI Hacker](https://www.schneier.com/blog/archives/2024/11/prompt-injection-defenses-against-llm-cyberattacks.htm)   |
 | [Alex Stamos](https://cyber.fsi.stanford.edu/io/people/alex-stamos) | Cybersecurity expert, The CISO’s CISO, Currently CISO at SentinelOne. |
 | [Brian Christian](https://brianchristian.org/) | Writes on the complexity of humans & computer <br> 📗Books The Alignment Problem Algorithms to Live By The Most Human Human |
+| [Samuel Hammond](https://www.secondbest.ca ) | Senior economist for the [Foundation for American Innovation](https://joinlincoln.org/) <br> Excellent Article 📄 [Ninety-five theses on AI](https://www.secondbest.ca/p/ninety-five-theses-on-ai)
