@@ -1,4 +1,4 @@
-## How to Use AIML Tools Day to Day
+## 🛠️ How to Use AIML Tools Day to Day
 | [Ethan Mollick](https://www.oneusefulthing.org/) |
 | :---- |
 | [Skill Leap AI](https://www.youtube.com/@SkillLeapAI) |
@@ -8,9 +8,9 @@
 | [Thomas Roccia](https://securitybreak.io/) Security focus |
 | [This Day in AI](https://www.youtube.com/@thisdayinai)  |
 
-## AIML Podcasts
+## 🎦 AIML Podcasts & Youtube
 
-| 🎧Podcast / Youtube  | ⚡️Why Recommended |
+| 🎧 Podcast / YouTube  | ⚡️Why Recommended |
 | :---- | :---- |
 | [The AI Breakdown](https://podcasts.apple.com/us/podcast/the-ai-daily-brief-formerly-the-ai-breakdown/id1680633614)   [Newsletter](https://theaibreakdown.beehiiv.com/) | Quick general overview of what is happening in AI |
 | [This Day in AI](https://podcasts.apple.com/in/podcast/this-day-in-ai-podcast/id1671087656)  | 2 hilarious Australian brothers building & experimenting with AI. Honest and real perspective on what works, the complexity etc. |
