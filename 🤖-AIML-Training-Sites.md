@@ -5,7 +5,7 @@
 
 ---
 
-## ⭐️ ✅ OpenAI Academy (OpenAI)
+## ⭐️ ✅ [OpenAI Academy](https://academy.openai.com/home) (OpenAI)
 
 A mix of online and in-person events, including workshops, discussions, and digital content.  
 The content ranges from AI basics to advanced integration for engineers and developers.
