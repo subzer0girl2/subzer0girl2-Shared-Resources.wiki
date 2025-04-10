@@ -18,13 +18,13 @@ The content ranges from AI basics to advanced integration for engineers and deve
 Target Audience AIML Builders and Developers
 
 ---
-## ⭐️ ✅ 💰 Learn Prompting (LearnPrompting.org)
+## ⭐️ ✅ 💰 [Learn Prompting](LearnPrompting.org)
 
 Many free resources and excellent for learning the nuances of prompting.
 
 ---
 
-## ✅ 💰 DeepLearning.AI
+## ✅ 💰 [DeepLearning.AI](https://www.deeplearning.ai/)
 
 Courses from beginner to advanced.  
 You can audit individual courses for free, but graded assignments are locked behind a paywall.
