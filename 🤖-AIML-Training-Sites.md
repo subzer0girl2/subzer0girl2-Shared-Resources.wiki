@@ -11,7 +11,13 @@ A mix of online and in-person events, including workshops, discussions, and digi
 The content ranges from AI basics to advanced integration for engineers and developers.
 
 ---
+-
 
+## ⭐️ ✅ Hugging Face - [The LLM Course](https://huggingface.co/learn/llm-course/chapter1/1)
+
+Target Audience AIML Builders and Developers
+
+---
 ## ⭐️ ✅ 💰 Learn Prompting (LearnPrompting.org)
 
 Many free resources and excellent for learning the nuances of prompting.
