@@ -8,6 +8,9 @@ Welcome to Sandy Dunn Shared Resources wiki!
 📚 [Recommended Books on Artificial Intelligence & Human Cognitive Intelligence](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%93%9A-Recommended-Books-on-Artificial-Intelligence-&-Human-Cognitive-Intelligence) <br> 
 🚨 [Smart People to think about US AIML National Policy](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%9A%A8-Smart-People-to-think-about-US-AIML-National-Policy)
 
+### AI Agents
+👾 [Information on AI Agents]9https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%91%BE-AI-Agents)
+
 ### List of Artificially Themed Movies or Documentaries
 🍿 [Artificially Themed Movies or Documentaries](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%8D%BF-Artificially-Themed-Movies-or-Documentaries)
 
