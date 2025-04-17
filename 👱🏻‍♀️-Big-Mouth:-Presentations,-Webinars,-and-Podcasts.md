@@ -5,7 +5,8 @@
 ### May 2025
 
 ### April 2025
-🤖 RSA CISO Panel Tuesday April 29 
+🤖 RSA CISO Panel Tuesday April 29
+🤖 SAIC Presentation Wednesday April 16 [Slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/SAIC-AI-Security-SandyDunn4-16-25%20.pdf) 
 ### March 2025
 🤖 March 12 BSU Students
 
