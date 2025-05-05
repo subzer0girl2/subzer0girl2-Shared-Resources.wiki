@@ -5,9 +5,11 @@
 ### May 2025
 
 ### April 2025
-🤖 RSA CISO Panel Tuesday April 29
-🤖 SAIC Presentation Wednesday April 16 [Slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/SAIC-AI-Security-SandyDunn4-16-25%20.pdf)<br>
-🤖 OWASP GenAI Summit Wednesday April 30 - OWASP GenAI COMPASS 
+🤖 April 30 SysDig Cyber Yacht AI Security <br>
+🤖 April 30 OWASP GenAI Summit - OWASP GenAI COMPASS <br>
+🤖 April 29 RSA CISO Panel hosted by Straiv Group (Jess Hilton & Chloe Lewis) with Diana Kelley, Allie Howe, Aysha Khan,  <br> 
+🤖 April 16 SAIC Presentation Wednesday  [Slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/SAIC-AI-Security-SandyDunn4-16-25%20.pdf)<br>
+
 ### March 2025
 🤖 March 12 BSU Students
 
