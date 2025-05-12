@@ -3,7 +3,7 @@
 ### June 2025
 
 ### May 2025
-🤖 May 15 Boise ISACA Annual General Meeting[slides] <br>
+🤖 May 15 Boise ISACA Annual General Meeting [slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/Boise-ISACA-5.15.25.pdf) <br>
 ### April 2025
 🤖 April 30 SysDig Cyber Yacht AI Security <br>
 🤖 April 30 OWASP GenAI Summit - OWASP GenAI COMPASS <br>
