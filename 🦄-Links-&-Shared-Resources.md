@@ -15,5 +15,8 @@ Welcome to Sandy Dunn Shared Resources wiki!
 ### List of Artificially Themed Movies or Documentaries
 🍿 [Artificially Themed Movies or Documentaries](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%8D%BF-Artificially-Themed-Movies-or-Documentaries)
 
+### OWASP GenAI COMPASS
+🧭 [Download OWASP GenAI COMPASS](https://docs.google.com/spreadsheets/d/16MdrxxQ-LTjTqALf_g-K_Vaj1yMKGAntVGTOCU6-3X4/copy)
+
 ### AI Threat Map v 2.0
 🗡️ [AI-Threat-Mind-Map](https://github.com/subzer0girl2/AI-Threat-Mind-Map)
