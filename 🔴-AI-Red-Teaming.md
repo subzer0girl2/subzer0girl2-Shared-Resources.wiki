@@ -1,1 +1,2 @@
-OWASP GenAI List of Vulnerable [LLM Sites](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Vulnerable-LLM-Applications)
+🧨 OWASP GenAI List of Vulnerable [LLM Sites](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Vulnerable-LLM-Applications)
+🧨 Dylan Ayrey 2025 BSides San Francisco Talk [This is how you make a $100 billion AI worm](https://www.youtube.com/watch?v=s4RKXTC8iuM)
