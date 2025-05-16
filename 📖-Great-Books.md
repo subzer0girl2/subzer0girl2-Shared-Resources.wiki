@@ -1,3 +1,4 @@
+🔥 [Link to AIML Book Page ](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%93%9A-Recommended-Books-on-Artificial-Intelligence-&-Human-Cognitive-Intelligence)
 ## AI Security, Cybersecurity, Spies, Hacking, Espionage Books <br>
 AI Security <br>
 📌 [Red Teaming AI: Attacking & Defending Intelligent Systems (AI Security Book 1)](https://a.co/d/6TA0iFH)<br>
