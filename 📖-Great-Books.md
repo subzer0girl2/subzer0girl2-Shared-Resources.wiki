@@ -1,5 +1,6 @@
-## Cybersecurity, Spies, Hacking, Espionage Books <br>
-
+## AI Security, Cybersecurity, Spies, Hacking, Espionage Books <br>
+AI Security <br>
+📌 [Red Teaming AI: Attacking & Defending Intelligent Systems (AI Security Book 1)](https://a.co/d/6TA0iFH)<br>
 Still Excellent Reading ! <br>
 📌 [Stealing the Network: How to Own the Box](https://a.co/d/6pWYnie) <br>
 📌 [Stealing the Network: How to Own an Identity](https://a.co/d/gks8ko9) <br>
