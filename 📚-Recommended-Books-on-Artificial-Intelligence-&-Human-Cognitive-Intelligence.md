@@ -1,3 +1,4 @@
+🔥 [Link to Red Teaming, Cybersecurity, & Business Books](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%93%96-Great-Books)
 ## Artificial Intelligence Books
 
 | Author | Book / Article | Why Recommended |
