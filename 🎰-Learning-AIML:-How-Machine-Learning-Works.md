@@ -1,4 +1,5 @@
 Beginner friendly resources to help you understand large language models, transformers, and generative AI.
+## ⭐️ [Software in the era of AI](https://www.youtube.com/watch?v=LCEmiRjPEtQ)
 ## ⭐️ [The Surprising Power of Next Word Prediction](https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/)
 
 ## ⭐️ [Generative AI exists because of the transformer](https://ig.ft.com/generative-ai/)
