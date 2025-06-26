@@ -1,0 +1,13 @@
+## AI Podcasts & Youtube
+
+| 🎧 Podcast / YouTube  | ⚡️Why Recommended |
+| :---- | :---- |
+| [The AI Breakdown](https://podcasts.apple.com/us/podcast/the-ai-daily-brief-formerly-the-ai-breakdown/id1680633614)   [Newsletter](https://theaibreakdown.beehiiv.com/) | Quick general overview of what is happening in AI |
+| [This Day in AI](https://podcasts.apple.com/in/podcast/this-day-in-ai-podcast/id1671087656)  | 2 hilarious Australian brothers building & experimenting with AI. Honest and real perspective on what works, the complexity etc. |
+| [The Cognitive Revolution](https://podcasts.apple.com/us/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431) AI Builders, Researchers, and Live Player Analysis | Really deep dives into AI and the future. Excellent [Episode with Amelie Schreiber](https://podcasts.apple.com/us/podcast/the-ai-revolution-in-biology-from-vaccines-to-protein/id1669813431?i=1000656716261)  |
+
+
+## Cybersecurity
+| 🎧 Podcast / YouTube  | ⚡️Why Recommended |
+| :---- | :---- |
+| [Cyber Confidential](https://rss.com/podcasts/cyber-confidential/2077619/) | It feels like you are in the room with Joe Sullivan, Jim Higgins, Vitaly Gudanets, and Chenxi Wang are the four co-hosts of the Cyber Confidential Podcast, as they discuss the challenges CISOs face and typically don't share out in the open. |
