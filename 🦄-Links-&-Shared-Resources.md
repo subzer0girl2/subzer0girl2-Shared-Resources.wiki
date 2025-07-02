@@ -1,5 +1,5 @@
 # Welcome to Sandy Dunn Shared Resources Wiki!
-### 🤖 [AI Security Checklists Here](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%A4%96-AI-Security-Checklists-Here) <br>
+### 🤖 [Sandy Sunshine AI Security Checklists Here](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%A4%96-AI-Security-Checklists-Here) <br>
 ### 🎯 Sandy presentations & podcasts [here](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%91%B1%F0%9F%8F%BB%E2%80%8D%E2%99%80%EF%B8%8F-Big-Mouth:-Presentations,-Webinars,-and-Podcasts) <br>
 
 ***
