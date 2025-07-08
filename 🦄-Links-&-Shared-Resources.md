@@ -7,7 +7,8 @@
 ## Recommended Artificial Intelligence Resources
 
 ***
-
+### Beta OWASP GenAI COMPASS
+⚙︎ [Link to resources](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%A7%AD-Beta-OWASP-GenAI-COMPASS)
 ### Learning about AIML
 📢 [Top AI Voices I Follow](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%93%A2-Top-AI-Voices-I-Follow) <br>
 🤼 [People I Watch, Listen to, and Follow to Learn about using AIML](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/wiki/%F0%9F%93%A2-Top-AI-Voices-I-Follow) <br>
