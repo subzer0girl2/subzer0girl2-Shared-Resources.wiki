@@ -1,5 +1,5 @@
 
-
+### July 2025 Learnprompting.org AI Master Class [slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/LearnPrompting-AI%20Master%20class%207925.pdf)
 ### June 2025
 
 ### May 2025
