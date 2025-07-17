@@ -5,4 +5,6 @@
 
 [🚨 2025 SIEM Run book for GenAI Incident Investigation](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%9A%A8%20SIEM%20Runbook%20for%20GenAI%20Incident%20Investigation.pdf) <br>
 
-[🧮 AI Updates for Organization's Enterprise Risk Register](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%A7%AE%20AIRisk%20Updates%20For%20Enterprise%20Risk%20Register.pdf)
+[🧮 AI Updates for Organization's Enterprise Risk Register](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%A7%AE%20AIRisk%20Updates%20For%20Enterprise%20Risk%20Register.pdf)<br>
+ 
+[🛟 Organization AI Security Preparedness Short List](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%9B%9F%20Organization%20AI%20Security%20Preparedness%20Short%20List.pdf)
