@@ -1,4 +1,5 @@
 ## AI Security Checklists
+[🍿 LLM Enhanced Threats SOC Update Checklist](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%8D%BF%20LLM%20Enhanced%20Threats%20SOC%20Update%20Checklist.pdf) <br>
 [🍩 AI System Card Review Checklist](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%8D%A9%20AI%20System%20Card%20Review%20Checklist%20v2.pdf) <br>
 
 [🚨 2025 IR Update Checklist - AI Incident Response](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%9A%A8%20%202025%20Incident%20Response%20Updates%20Checklist%2052825.pdf) <br>
