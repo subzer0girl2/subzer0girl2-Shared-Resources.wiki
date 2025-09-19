@@ -1,4 +1,10 @@
 
+### October 2025
+📊 
+### September 2025
+📊 September 3 Unite.AI Interview Series [link](https://www.unite.ai/sandy-dunn-ciso-at-splx-interview-series/)
+### August 2025
+
 ### July 2025 
 🤖 July 9 Learnprompting.org AI Master Class [slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/LearnPrompting-AI%20Master%20class%207925.pdf)
 ### June 2025
