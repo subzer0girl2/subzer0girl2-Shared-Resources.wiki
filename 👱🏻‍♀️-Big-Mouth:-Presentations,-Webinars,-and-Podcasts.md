@@ -3,6 +3,7 @@
 📊 
 ### September 2025
 📊 September 3 Unite.AI Interview Series [link](https://www.unite.ai/sandy-dunn-ciso-at-splx-interview-series/)
+🤖 September 24 The Zero Trust Podcast with Conor Sherman and Stuart Mitchell [Link](https://podcasts.apple.com/us/podcast/whats-our-nuclear-meltdown-understanding-risk-in-the/id1834040829?i=1000728194079)
 ### August 2025
 
 ### July 2025 
