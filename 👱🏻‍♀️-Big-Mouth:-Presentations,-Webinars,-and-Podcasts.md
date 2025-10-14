@@ -1,6 +1,10 @@
 
 ### October 2025
-📊 
+🤖 October 9 The Official Cybersecurity Summit: Trust at the Edge: Navigating GenAI Innovation and Security - Threat Defense COMPASS [slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/OWASP%20COMPASS%20CyberRisk%20Alliance%2010925.pdf) <br>
+🤖 October 10 Digital Innovation Global Program on Innovation and Entrepreneurship for the 21st Century AI-driven Digital Economy: Presentation AI KABOOM [slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/AI-Kaboom%20101025.pdf) <br>
+🤖 October 14 SV-ISSAA The Alien & The AI Horizon [slides](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/The%20Alien%20-%20the%20AI%20Horizon%20-%20SV-ISSA-14%20october25.pdf).  <br>
+
+
 ### September 2025
 📊 September 3 Unite.AI Interview Series [link](https://www.unite.ai/sandy-dunn-ciso-at-splx-interview-series/)<br>
 🤖 September 24 The Zero Trust Podcast with Conor Sherman and Stuart Mitchell [Link](https://podcasts.apple.com/us/podcast/whats-our-nuclear-meltdown-understanding-risk-in-the/id1834040829?i=1000728194079)
