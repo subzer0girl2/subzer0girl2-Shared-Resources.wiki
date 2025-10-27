@@ -9,4 +9,6 @@
 
 [🧮 AI Updates for Organization's Enterprise Risk Register](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%A7%AE%20AIRisk%20Updates%20For%20Enterprise%20Risk%20Register.pdf)<br>
  
-[🛟 Organization AI Security Preparedness Short List](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%9B%9F%20Organization%20AI%20Security%20Preparedness%20Short%20List.pdf)
+[🛟 Organization AI Security Preparedness Short List](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%9B%9F%20Organization%20AI%20Security%20Preparedness%20Short%20List.pdf)<br> 
+
+[👾 2025 GenAI Logging Checklist](https://github.com/subzer0girl2/subzer0girl2-Shared-Resources/blob/main/%F0%9F%91%BE%202025%20GenAI%20Logging%20Checklist.pdf)<br>
